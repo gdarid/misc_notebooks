@@ -1,0 +1,15 @@
+name: misc_notebooks
+channels:
+  - https://prefix.dev/emscripten-forge-4x
+  - https://prefix.dev/conda-forge
+dependencies:
+  - xeus-python # A Jupyter kernel for Python
+  - matplotlib
+  - bokeh
+  - jupyter_bokeh
+  - autograd
+  - ipywidgets
+  - xeus-r # A Jupyter kernel for R
+  - xeus-cpp # A Jupyter kernel for C++
+  - pip: # List Python wheels from PyPi here
+    - ipyleaflet
